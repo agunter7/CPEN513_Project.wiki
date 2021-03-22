@@ -10,3 +10,5 @@
     a) Cell granularity - When a cell is overconsumed, pick one route to get that cell. The route that is picked could still be ripped-up later, but it would keep the cell for which it was picked as an "owner". (In this scheme, would it be a good idea to let a net that owns a cell later abandon the cell?)
 
     b) Track granularity - When nets conflict, pick a single net that will keep/own all of its current cells.
+
+When we rip-up a route, do we always rip-up the whole thing or does it make sense to rip-up only a part of the route? (Context: 2-pin nets)
