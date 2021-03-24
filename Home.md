@@ -7,7 +7,8 @@
 
 2) Negotiated-congestion. Each route is performed without considering other routes as obstructions. For each conflict, pick only a single route to keep. Granularity of decision-making can be one of:
 
-    a) Cell granularity - When a cell is overconsumed, pick one route to get that cell. The route that is picked could still be ripped-up later, but it would keep the cell for which it was picked as an "owner". (In this scheme, would it be a good idea to let a net that owns a cell later abandon the cell?)
+    a) Cell granularity - When a cell is overconsumed, pick one route to get that cell. The route that is picked could still be ripped-up later, but it would keep the cell for which it was picked as an "owner". (In this scheme, would it be a good idea to let a net that owns a cell later abandon the cell?) **This is the method we currently implement**
+
 
     b) Track granularity - When nets conflict, pick a single net that will keep/own all of its current cells.
 
